@@ -1,0 +1,73 @@
+{
+  "title": "주식 정보 사이트 추천 공유",
+  "description": "상한가·급등주, 미국 급등주, 연기금 추종 종목, 배당 일정까지 매일 업데이트되는 주식 정보 사이트 추천. ISA·연금 절세, 공공임대주택 등 재테크 가이드도 한곳에서 모아 봅니다.",
+  "h1": "주식 정보 사이트 추천",
+  "profile": {
+    "initials": "RI",
+    "name": "리치인포허브",
+    "handle": "@richinfohub",
+    "tagline": "매일 업데이트되는 주식 데이터와\n1,300개+ 재테크 가이드"
+  },
+  "hero": {
+    "id": "hero_sanghanga",
+    "badge": "매일 10시, 16시 업데이트",
+    "title": "오늘의 상한가·급등 종목분석",
+    "pct": "+30.00%",
+    "desc": "오늘 급등·상한가 도달 종목과 사유를 한눈에",
+    "url": "https://stock.richinfohub.com/오늘의상한가급등주/"
+  },
+  "sections": [
+    {
+      "label": "주식 데이터",
+      "links": [
+        {
+          "id": "usa_stock_gainer",
+          "title": "미국주식 급등주 분석",
+          "desc": "오늘 급등한 미국주식 종목과 사유 분석",
+          "url": "https://stock.richinfohub.com/us-stock-gainers/"
+        },
+        {
+          "id": "pension_stock",
+          "title": "연기금 추종 종목",
+          "desc": "연기금이 신규 매수, 매도한 종목은?",
+          "url": "https://stock.richinfohub.com/pension-stocks/"
+        }
+      ]
+    },
+    {
+      "label": "재테크 가이드",
+      "links": [
+        {
+          "id": "featured_post",
+          "title": "이번 주 추천 글",
+          "desc": "인스타그램에서 소개한 글 모아보기",
+          "url": "https://richinfohub.com/"
+        },
+        {
+          "id": "public_lent",
+          "title": "공공임대주택 총정리",
+          "desc": "나는 어디에 넣어야 하나?",
+          "url": "https://richinfohub.com/%ea%b3%b5%ea%b3%b5%ec%9e%84%eb%8c%80%ec%a3%bc%ed%83%9d-%ec%a2%85%eb%a5%98/"
+        },
+        {
+          "id": "hub_isa",
+          "title": "ISA·연금 절세 가이드",
+          "desc": "계좌 개설부터 세금 혜택까지 총정리",
+          "url": "https://richinfohub.com/isa-%ea%b3%84%ec%a2%8c%ea%b0%9c%ec%84%a4/"
+        }
+      ]
+    },
+    {
+      "label": "더 보기",
+      "links": [
+        {
+          "id": "blog_home",
+          "title": "리치인포허브 블로그",
+          "desc": "금융 · 투자 · 정부지원 정보 전체 글",
+          "url": "https://richinfohub.com/"
+        }
+      ]
+    }
+  ],
+  "footer": "본 페이지의 정보는 투자 권유가 아니며,\n투자 판단의 책임은 투자자 본인에게 있습니다."
+}

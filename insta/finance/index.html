@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>링크 모음</title>
+<!-- GA4 (localhost에서는 로드하지 않음) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  if (!/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-WZN0F0FBKN';
+    document.head.appendChild(s);
+    gtag('js', new Date());
+    gtag('config', 'G-WZN0F0FBKN');
+  }
+</script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="../linkhub.css">
+</head>
+<body>
+<!-- 내용은 같은 폴더의 data.json으로 채워진다. 새 주제 추가 = 이 폴더 복사 + data.json 수정 -->
+<div class="wrap"></div>
+<script src="../linkhub.js"></script>
+</body>
+</html>
