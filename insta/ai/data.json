@@ -1,0 +1,52 @@
+{
+  "title": "AI로 만든 게임 모음 · AI테크업",
+  "description": "AI로 직접 만든 무료 웹게임 모음. 수박게임 우주버전, 아이돌 이상형 월드컵, 넌센스 퀴즈, AX 시뮬레이션 게임을 설치 없이 바로 플레이하세요.",
+  "h1": "AI로 만든 게임 모음",
+  "profile": {
+    "initials": "AI",
+    "name": "AI테크업",
+    "handle": "",
+    "tagline": "AI로 직접 만든 작업물을 공유합니다\n설치 없이 바로 즐겨보세요"
+  },
+  "sections": [
+    {
+      "label": "게임",
+      "style": "hero",
+      "links": [
+        {
+          "id": "space_watermelon",
+          "badge": "우주 합체 퍼즐",
+          "title": "수박게임 우주버전",
+          "pct": "PLAY",
+          "desc": "달에서 블랙홀까지, 행성을 합쳐 키우는 우주 퍼즐",
+          "url": "https://space.aitechupdate.com"
+        },
+        {
+          "id": "ideal_worldcup",
+          "badge": "이상형 월드컵",
+          "title": "아이돌 이상형 월드컵",
+          "pct": "PLAY",
+          "desc": "1세대부터 5세대까지, 내 최애를 골라보기",
+          "url": "https://ideal.aitechupdate.com/"
+        },
+        {
+          "id": "quizplay",
+          "badge": "퀴즈",
+          "title": "넌센스 퀴즈게임",
+          "pct": "PLAY",
+          "desc": "넌센스·아재개그부터 상식 퀴즈까지",
+          "url": "https://quizplay.aitechupdate.com/"
+        },
+        {
+          "id": "ax_simulation",
+          "badge": "경영 시뮬레이션",
+          "title": "AX Simulation 게임",
+          "pct": "PLAY",
+          "desc": "CEO가 되어 회사의 AI 전환에서 살아남기",
+          "url": "https://ax.aitechupdate.com"
+        }
+      ]
+    }
+  ],
+  "footer": "새로운 작업물은 계속 추가됩니다!"
+}

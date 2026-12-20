@@ -42,6 +42,21 @@
     return a;
   }
 
+  // 강조형 카드 (상단 hero, 또는 "style": "hero"인 섹션의 링크)
+  function heroCard(item) {
+    var card = trackedLink('hero', item.id || 'hero', item.url);
+    var live = el('span', 'live');
+    live.appendChild(el('span', 'dot'));
+    live.appendChild(document.createTextNode(item.badge || ''));
+    card.appendChild(live);
+    var row = el('div', 'row');
+    row.appendChild(el('span', 'title', item.title));
+    row.appendChild(el('span', 'pct', item.pct));
+    card.appendChild(row);
+    card.appendChild(el('p', 'desc', item.desc));
+    return card;
+  }
+
   function render(cfg, wrap) {
     var profile = cfg.profile || {};
 
@@ -65,20 +80,7 @@
     wrap.appendChild(header);
 
     // 시그니처 카드
-    var hero = cfg.hero;
-    if (hero && hero.url) {
-      var card = trackedLink('hero', hero.id || 'hero', hero.url);
-      var live = el('span', 'live');
-      live.appendChild(el('span', 'dot'));
-      live.appendChild(document.createTextNode(hero.badge || ''));
-      card.appendChild(live);
-      var row = el('div', 'row');
-      row.appendChild(el('span', 'title', hero.title));
-      row.appendChild(el('span', 'pct', hero.pct));
-      card.appendChild(row);
-      card.appendChild(el('p', 'desc', hero.desc));
-      wrap.appendChild(card);
-    }
+    if (cfg.hero && cfg.hero.url) wrap.appendChild(heroCard(cfg.hero));
 
     // 링크 섹션
     (cfg.sections || []).forEach(function (section) {
@@ -86,6 +88,10 @@
       var nav = el('nav', 'links');
       (section.links || []).forEach(function (link) {
         if (!link.url) return;
+        if (section.style === 'hero') {
+          nav.appendChild(heroCard(link));
+          return;
+        }
         var a = trackedLink('link', link.id || 'link', link.url);
         var txt = el('span', 'txt');
         txt.appendChild(el('b', null, link.title));
