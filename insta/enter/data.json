@@ -1,0 +1,102 @@
+{
+  "title": "펀피드 · 스타 연예 소식",
+  "description": "드라마·예능부터 아이돌, 스타 패션까지 오늘 화제인 연예 소식을 정리합니다. 제목만 봐서는 알 수 없는 '진짜 이유'를 분석합니다.",
+  "h1": "펀피드",
+  "profile": {
+    "initials": "FF",
+    "name": "펀피드",
+    "handle": "@funfeed",
+    "tagline": "오늘도 당신의 하루에 한 스푼의 FUN을\n연예 · 방송 · 패션 이야기"
+  },
+  "hero": {
+    "id": "hero_blog_home",
+    "badge": "매일 아침 업데이트",
+    "title": "오늘의 연예 이슈",
+    "pct": "NEW",
+    "desc": "화제의 그 소식, 진짜 이유까지 정리해서",
+    "url": "https://blog.naver.com/funfeed"
+  },
+  "sections": [
+    {
+      "label": "지금 뜨는 글",
+      "links": [
+        {
+          "id": "netflix_scandal",
+          "title": "넷플릭스 '스캔들' 지창욱·손예진",
+          "desc": "위험한 내기를 받아들인 진짜 이유",
+          "url": "https://blog.naver.com/funfeed/224392750282"
+        },
+        {
+          "id": "solo_33",
+          "title": "나는솔로 33기 오리백숙 데이트",
+          "desc": "러버덕 한 마리가 뒤집은 2대1 데이트",
+          "url": "https://blog.naver.com/funfeed/224392749809"
+        },
+        {
+          "id": "parksoohong_guam",
+          "title": "박수홍 괌 비행기 지연 논란",
+          "desc": "대한항공 대응에 여론이 뒤집힌 이유",
+          "url": "https://blog.naver.com/funfeed/224391590758"
+        }
+      ]
+    },
+    {
+      "label": "화제의 인물",
+      "links": [
+        {
+          "id": "miss_korea_70",
+          "title": "제70회 미스코리아 진 우서윤",
+          "desc": "당선 하루 전 올라온 사진 한 장의 정체",
+          "url": "https://blog.naver.com/funfeed/224387195850"
+        },
+        {
+          "id": "jang_dongyoon",
+          "title": "장동윤 결혼 발표",
+          "desc": "예비신부 김승윤, 영화 '누룩'에서 시작된 인연",
+          "url": "https://blog.naver.com/funfeed/224389447916"
+        },
+        {
+          "id": "oh_eunyoung",
+          "title": "오은영 상담 예약 방법",
+          "desc": "대한민국 대표 멘토의 반전 인생사",
+          "url": "https://blog.naver.com/funfeed/224385348594"
+        }
+      ]
+    },
+    {
+      "label": "스타 패션",
+      "links": [
+        {
+          "id": "ko_soyoung",
+          "title": "고소영 54세 여름 패션",
+          "desc": "데뷔 35년 만의 단발이 유독 어울리는 이유",
+          "url": "https://blog.naver.com/funfeed/224385202162"
+        },
+        {
+          "id": "jennie_croptop",
+          "title": "제니 여름 사복 크롭탑",
+          "desc": "다들 찾는다는 그 브랜드와 가격",
+          "url": "https://blog.naver.com/funfeed/224382895150"
+        },
+        {
+          "id": "longchamp",
+          "title": "롱샴 가방이 또 품절인 이유",
+          "desc": "고현정·강민경이 든 그 모델 정리",
+          "url": "https://blog.naver.com/funfeed/224382894471"
+        }
+      ]
+    },
+    {
+      "label": "더 보기",
+      "links": [
+        {
+          "id": "blog_home",
+          "title": "펀피드 블로그 전체 글",
+          "desc": "연예 · 방송 · 패션 소식 모아보기",
+          "url": "https://blog.naver.com/funfeed"
+        }
+      ]
+    }
+  ],
+  "footer": "오늘도 즐거운 하루 되세요!"
+}
