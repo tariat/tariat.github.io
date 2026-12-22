@@ -14,6 +14,14 @@
       "style": "hero",
       "links": [
         {
+          "id": "kids_xmas_gift",
+          "badge": "크리스마스 특집",
+          "title": "초등학생 크리스마스 선물 월드컵",
+          "pct": "NEW",
+          "desc": "산타 할아버지께 딱 하나만 받는다면? 16강으로 골라 보기",
+          "url": "https://ideal.aitechupdate.com/worldcup/cup.html?wc=kids-xmas-gift"
+        },
+        {
           "id": "space_watermelon",
           "badge": "우주 합체 퍼즐",
           "title": "수박게임 우주버전",
