@@ -18,6 +18,17 @@
   },
   "sections": [
     {
+      "label": "새 분석",
+      "links": [
+        {
+          "id": "samsung_biologics",
+          "title": "삼성바이오로직스 주가 전망",
+          "desc": "폴리펩타이드 2.7조 인수, 주가는 언제 답하나",
+          "url": "https://stock.richinfohub.com/blog/삼성바이오로직스-주가-전망/"
+        }
+      ]
+    },
+    {
       "label": "주식 데이터",
       "links": [
         {
