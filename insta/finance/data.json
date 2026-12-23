@@ -21,10 +21,10 @@
       "label": "새 분석",
       "links": [
         {
-          "id": "samsung_biologics",
-          "title": "삼성바이오로직스 주가 전망",
-          "desc": "폴리펩타이드 2.7조 인수, 주가는 언제 답하나",
-          "url": "https://stock.richinfohub.com/blog/삼성바이오로직스-주가-전망/"
+          "id": "yearend_dividend",
+          "title": "연말 배당주 41종목",
+          "desc": "12월 28일까지 사야 받는 종목별 배당금",
+          "url": "https://stock.richinfohub.com/blog/연말-배당주/"
         }
       ]
     },
