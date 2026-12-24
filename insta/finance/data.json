@@ -21,6 +21,12 @@
       "label": "새 분석",
       "links": [
         {
+          "id": "cyber_security",
+          "title": "국내 사이버보안 대장주 9종목",
+          "desc": "안랩·엔키화이트햇·지니언스, 무엇을 막는 회사일까",
+          "url": "https://stock.richinfohub.com/blog/사이버보안-관련주/"
+        },
+        {
           "id": "yearend_dividend",
           "title": "연말 배당주 41종목",
           "desc": "12월 28일까지 사야 받는 종목별 배당금",
