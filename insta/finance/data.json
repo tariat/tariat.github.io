@@ -21,6 +21,12 @@
       "label": "새 분석",
       "links": [
         {
+          "id": "rare_earth",
+          "title": "희토류 관련주 8종목",
+          "desc": "희토류를 실제로 다루는 회사는 어디일까",
+          "url": "https://stock.richinfohub.com/blog/희토류-관련주/"
+        },
+        {
           "id": "cyber_security",
           "title": "국내 사이버보안 대장주 9종목",
           "desc": "안랩·엔키화이트햇·지니언스, 무엇을 막는 회사일까",
