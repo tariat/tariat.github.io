@@ -44,6 +44,12 @@
       "label": "주식 데이터",
       "links": [
         {
+          "id": "stock_calendar",
+          "title": "주식 일정 캘린더",
+          "desc": "이번 주 실적·배당락·경제지표, 빠진 일정은 직접 추가",
+          "url": "https://stock.richinfohub.com/stock-calendar/"
+        },
+        {
           "id": "usa_stock_gainer",
           "title": "미국주식 급등주 분석",
           "desc": "오늘 급등한 미국주식 종목과 사유 분석",
