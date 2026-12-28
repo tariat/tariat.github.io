@@ -1,6 +1,6 @@
 {
   "title": "AI로 만든 게임 모음 · AI테크업",
-  "description": "AI로 직접 만든 무료 웹게임 모음. 수박게임 우주버전, 아이돌 이상형 월드컵, 넌센스 퀴즈, AX 시뮬레이션 게임을 설치 없이 바로 플레이하세요.",
+  "description": "AI로 직접 만든 무료 웹게임 모음. 삼국시대 문무전, 연개소문 무쌍전(1장 무료), 수박게임 우주버전, 아이돌 이상형 월드컵, 넌센스 퀴즈, AX 시뮬레이션 게임을 설치 없이 바로 플레이하세요.",
   "h1": "AI로 만든 게임 모음",
   "profile": {
     "initials": "AI",
@@ -13,6 +13,22 @@
       "label": "게임",
       "style": "hero",
       "links": [
+        {
+          "id": "munmu_srpg",
+          "badge": "삼국시대 턴제 전략",
+          "title": "삼국시대 문무전",
+          "pct": "NEW",
+          "desc": "대야성에서 기벌포까지, 문무왕의 삼국통일 11장 무료",
+          "url": "https://munmu.aitechupdate.com/"
+        },
+        {
+          "id": "yeon_musou",
+          "badge": "고구려 무쌍 액션",
+          "title": "삼국시대 연개소문 무쌍전",
+          "pct": "NEW",
+          "desc": "642년 평양성, 연개소문이 되어 대군을 베기 (1장 무료)",
+          "url": "https://yeon.aitechupdate.com/"
+        },
         {
           "id": "kids_xmas_gift",
           "badge": "크리스마스 특집",
