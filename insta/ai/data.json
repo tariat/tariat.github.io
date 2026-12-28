@@ -1,6 +1,6 @@
 {
   "title": "AI로 만든 게임 모음 · AI테크업",
-  "description": "AI로 직접 만든 무료 웹게임 모음. 삼국시대 문무전, 연개소문 무쌍전(1장 무료), 수박게임 우주버전, 아이돌 이상형 월드컵, 넌센스 퀴즈, AX 시뮬레이션 게임을 설치 없이 바로 플레이하세요.",
+  "description": "AI로 직접 만든 무료 웹게임 모음. 삼국시대 문무전, 연개소문 무쌍전(1장 무료), 수박게임 우주버전, 아이돌 이상형 월드컵, 넌센스 퀴즈, 경영 시뮬레이션 AX CEO를 설치 없이 바로 플레이하세요.",
   "h1": "AI로 만든 게임 모음",
   "profile": {
     "initials": "AI",
@@ -30,14 +30,6 @@
           "url": "https://yeon.aitechupdate.com/"
         },
         {
-          "id": "kids_xmas_gift",
-          "badge": "크리스마스 특집",
-          "title": "초등학생 크리스마스 선물 월드컵",
-          "pct": "NEW",
-          "desc": "산타 할아버지께 딱 하나만 받는다면? 16강으로 골라 보기",
-          "url": "https://ideal.aitechupdate.com/worldcup/cup.html?wc=kids-xmas-gift"
-        },
-        {
           "id": "space_watermelon",
           "badge": "우주 합체 퍼즐",
           "title": "수박게임 우주버전",
@@ -64,10 +56,18 @@
         {
           "id": "ax_simulation",
           "badge": "경영 시뮬레이션",
-          "title": "AX Simulation 게임",
+          "title": "AX CEO: 사장님의 AI 전환 생존기",
           "pct": "PLAY",
           "desc": "CEO가 되어 회사의 AI 전환에서 살아남기",
           "url": "https://ax.aitechupdate.com"
+        },
+        {
+          "id": "kids_xmas_gift",
+          "badge": "크리스마스 특집",
+          "title": "초등학생 크리스마스 선물 월드컵",
+          "pct": "PLAY",
+          "desc": "산타 할아버지께 딱 하나만 받는다면? 16강으로 골라 보기",
+          "url": "https://ideal.aitechupdate.com/worldcup/cup.html?wc=kids-xmas-gift"
         }
       ]
     }
