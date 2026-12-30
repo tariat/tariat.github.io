@@ -21,6 +21,12 @@
       "label": "새 분석",
       "links": [
         {
+          "id": "glass",
+          "title": "유리기판 관련주 8종목",
+          "desc": "3분기 보고서에 찍힌 유리기판 매출은 얼마일까",
+          "url": "https://stock.richinfohub.com/blog/유리기판-관련주/"
+        },
+        {
           "id": "ess",
           "title": "ESS 관련주 8종목",
           "desc": "계약 공시 11건 뒤 주가는 얼마나 올랐을까",
@@ -31,12 +37,6 @@
           "title": "로봇 관련주 9종목",
           "desc": "삼성·현대차 로봇과 실제로 연결된 회사는 어디일까",
           "url": "https://stock.richinfohub.com/blog/로봇-관련주/"
-        },
-        {
-          "id": "rare_earth",
-          "title": "희토류 관련주 8종목",
-          "desc": "희토류를 실제로 다루는 회사는 어디일까",
-          "url": "https://stock.richinfohub.com/blog/희토류-관련주/"
         }
       ]
     },
